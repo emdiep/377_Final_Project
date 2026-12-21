@@ -1,0 +1,49 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Crunch — Home</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="/js/home.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="/" class="brand">Campus Crunch</a>
+      <nav>
+        <a href="/" class="active">Home</a>
+        <a href="/pantry">My Pantry</a>
+        <a href="/about">About</a>
+        <a href="/help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Campus Crunch</h1>
+      <p>Search dorm-friendly recipes using ingredients you already have.</p>
+      <form id="searchForm" class="search-row">
+        <input type="text" id="ingredientsInput" value="rice,eggs" required />
+        <button type="submit">Find Recipes</button>
+      </form>
+      <div class="filters">
+        <label><input type="checkbox" id="filter15Min" /> Under 15-Min Prep</label>
+        <label><input type="checkbox" id="filterUnder3" /> Under $3 / Serving</label>
+      </div>
+    </section>
+
+    <section id="recipeGrid" class="grid"></section>
+
+    <section id="breakdownCard" class="card" style="display: none;">
+      <h2 id="breakdownTitle">Breakdown</h2>
+      <div class="chart-grid">
+        <canvas id="costChart"></canvas>
+        <canvas id="macroChart"></canvas>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

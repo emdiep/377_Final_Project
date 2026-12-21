@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Pantry — Campus Crunch</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="/js/pantry.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="/" class="brand">Campus Crunch</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/pantry" class="active">My Pantry</a>
+        <a href="/about">About</a>
+        <a href="/help">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>My Pantry & Budget Tracker</h1>
+      <form id="pantryForm" class="search-row">
+        <input type="text" id="itemName" placeholder="Ingredient (e.g., Oats)" required />
+        <select id="itemCategory">
+          <option value="Pantry Staple">Pantry Staple</option>
+          <option value="Produce">Produce</option>
+          <option value="Protein">Protein</option>
+          <option value="Dairy">Dairy</option>
+        </select>
+        <input type="number" id="itemCost" placeholder="Est. Cost ($)" step="0.01" min="0" value="0.00" />
+        <button type="submit">Add Item</button>
+      </form>
+      <p id="pantryStatus" class="status-msg" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Saved Items</h2>
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Category</th><th>Est. Cost</th><th>Action</th></tr>
+        </thead>
+        <tbody id="pantryTableBody"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Spending by Category</h2>
+      <div class="chart-box">
+        <canvas id="pantryChart"></canvas>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "campus-crunch",
+  "version": "1.0.0",
+  "description": "INST377 Final Project - Campus Crunch",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
